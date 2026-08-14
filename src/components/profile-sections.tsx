@@ -45,7 +45,7 @@ export function ContactCards({ contact }: ContactCardsProps) {
               <p className="text-xs font-semibold uppercase tracking-[0.20em] text-teal-700">
                 {item.label}
               </p>
-              <p className="mt-2 text-sm font-semibold text-stone-900">
+              <p className="mt-2 break-words text-sm font-semibold text-stone-900">
                 {item.value}
               </p>
             </>
@@ -53,14 +53,14 @@ export function ContactCards({ contact }: ContactCardsProps) {
 
           return item.href ? (
             <a
-              className="rounded-lg border border-stone-200 bg-white/80 p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg hover:shadow-teal-900/10"
+              className="min-w-0 rounded-lg border border-stone-200 bg-white/80 p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg hover:shadow-teal-900/10"
               href={item.href}
               key={item.label}>
               {content}
             </a>
           ) : (
             <div
-              className="rounded-lg border border-stone-200 bg-white/80 p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg hover:shadow-teal-900/10"
+              className="min-w-0 rounded-lg border border-stone-200 bg-white/80 p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg hover:shadow-teal-900/10"
               key={item.label}>
               {content}
             </div>
@@ -80,7 +80,7 @@ export function ExperienceSection({ experience }: ExperienceSectionProps) {
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
             Experience
           </p>
-          <h2 className="mt-4 text-3xl font-semibold leading-tight text-stone-950 sm:text-4xl">
+          <h2 className="mt-4 text-2xl font-semibold leading-tight text-stone-950 sm:text-4xl">
             Hands-on frontend training and real product work.
           </h2>
         </div>
@@ -91,7 +91,7 @@ export function ExperienceSection({ experience }: ExperienceSectionProps) {
               key={`${item.company}-${item.date}`}>
               <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                 <div>
-                  <h3 className="text-xl font-semibold text-stone-950">
+                  <h3 className="text-lg font-semibold text-stone-950 sm:text-xl">
                     {item.role}
                   </h3>
                   <p className="mt-1 font-medium text-teal-800">
@@ -126,7 +126,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
           Projects
         </p>
-        <h2 className="mt-4 text-3xl font-semibold leading-tight text-stone-950 sm:text-4xl">
+        <h2 className="mt-4 text-2xl font-semibold leading-tight text-stone-950 sm:text-4xl">
           Web apps, dashboards, and systems with practical user value.
         </h2>
       </div>
@@ -137,7 +137,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
             key={project.name}>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
               <div>
-                <h3 className="text-2xl font-semibold text-stone-950">
+                <h3 className="text-xl font-semibold text-stone-950 sm:text-2xl">
                   {project.name}
                 </h3>
                 <p className="mt-1 text-sm font-medium text-teal-800">
@@ -174,7 +174,7 @@ export function SkillsSection({ skillGroups }: SkillsSectionProps) {
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
               Technical Skills
             </p>
-            <h2 className="mt-4 text-3xl font-semibold leading-tight text-stone-950 sm:text-4xl">
+            <h2 className="mt-4 text-2xl font-semibold leading-tight text-stone-950 sm:text-4xl">
               Modern frontend stack with strong fundamentals.
             </h2>
           </div>
@@ -270,7 +270,7 @@ export function ContactCta() {
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-300">
             Contact
           </p>
-          <h2 className="mt-4 max-w-2xl text-3xl font-semibold leading-tight sm:text-4xl">
+          <h2 className="mt-4 max-w-2xl text-2xl font-semibold leading-tight sm:text-4xl">
             Ready to create clean, responsive frontend experiences.
           </h2>
           <p className="mt-4 max-w-2xl leading-7 text-stone-300">
