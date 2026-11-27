@@ -19,7 +19,7 @@ import {
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#f8f4ee] text-[#22302f]">
+    <main className="min-h-screen overflow-hidden bg-white text-[#22302f]">
       <ProfileHero navItems={navItems} />
       <ContactCards contact={contact} />
       <ExperienceSection experience={experience} />

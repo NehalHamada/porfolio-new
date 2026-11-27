@@ -15,11 +15,11 @@ export const contact = [
 export const experience = [
   {
     role: "Frontend Developer",
-    company: "Ahdaf web",
-    date: "03/2026 - 05/2026",
+    company: "Fixed Egypt (FEDIS)",
+    date: "08/2026 - Present",
     points: [
-      "Built a responsive website using React, Tailwind, and TypeScript.",
-      "Integrated APIs with Axios and managed data using React Query.",
+      "Built responsive, user-friendly web pages with Next.js and React, turning designs into clean, reusable components.",
+      "Developed a strong problem-solving mindset by breaking down features, debugging issues, and learning new tools quickly.",
     ],
   },
   {
@@ -94,6 +94,7 @@ export const skillGroups = [
       "React.js",
       "Next.js",
       "Redux Toolkit",
+      "RTK Query",
       "Tailwind CSS",
       "Sass",
       "Bootstrap",
@@ -103,7 +104,7 @@ export const skillGroups = [
   },
   {
     title: "Forms and Data",
-    items: ["Zod", "React Hook Form", "TanStack Query", "Zustand", "Axios"],
+    items: ["Zod", "React Hook Form", "TanStack Query", "Zustand"],
   },
   {
     title: "Tools",

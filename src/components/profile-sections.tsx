@@ -73,7 +73,7 @@ export function ContactCards({ contact }: ContactCardsProps) {
 export function ExperienceSection({ experience }: ExperienceSectionProps) {
   return (
     <AnimatedSection
-      className="bg-[#eef6f1] py-16"
+      className="bg-white py-16"
       id="experience"
       innerClassName="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:px-10">
         <div>
@@ -98,7 +98,7 @@ export function ExperienceSection({ experience }: ExperienceSectionProps) {
                     {item.company}
                   </p>
                 </div>
-                <p className="rounded-md bg-[#f8f4ee] px-3 py-1 text-sm font-semibold text-stone-600">
+                <p className="rounded-md bg-[#edf6f1] px-3 py-1 text-sm font-semibold text-[#00776e]">
                   {item.date}
                 </p>
               </div>
@@ -144,7 +144,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                   {project.meta}
                 </p>
               </div>
-              <p className="rounded-md bg-[#eef6f1] px-3 py-1 text-sm font-semibold text-stone-600">
+              <p className="rounded-md bg-[#edf6f1] px-3 py-1 text-sm font-semibold text-[#00776e]">
                 {project.date}
               </p>
             </div>
@@ -166,7 +166,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
 export function SkillsSection({ skillGroups }: SkillsSectionProps) {
   return (
     <AnimatedSection
-      className="bg-[#fffaf3] py-16"
+      className="bg-white py-16"
       id="skills"
       innerClassName="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
@@ -189,7 +189,7 @@ export function SkillsSection({ skillGroups }: SkillsSectionProps) {
                 <div className="mt-4 flex flex-wrap gap-2">
                   {group.items.map((skill) => (
                     <span
-                      className="rounded-md border border-stone-200 bg-[#f8f4ee] px-3 py-1.5 text-sm font-medium text-stone-700 transition duration-300 hover:-translate-y-0.5 hover:border-teal-200 hover:bg-teal-50 hover:text-teal-800"
+                      className="rounded-md bg-[#edf6f1] px-3 py-1.5 text-sm font-medium text-[#00776e] transition duration-300 hover:-translate-y-0.5 hover:bg-[#00776e] hover:text-white"
                       key={skill}>
                       {skill}
                     </span>
@@ -249,7 +249,7 @@ export function MoreInfoSection({
           <div className="mt-5 flex flex-wrap gap-2">
             {softSkills.map((skill) => (
               <span
-                className="rounded-md bg-[#eef6f1] px-3 py-1.5 text-sm font-medium text-teal-800 transition duration-300 hover:bg-teal-700 hover:text-white"
+                className="rounded-md bg-[#edf6f1] px-3 py-1.5 text-sm font-medium text-[#00776e] transition duration-300 hover:bg-[#00776e] hover:text-white"
                 key={skill}>
                 {skill}
               </span>
@@ -263,30 +263,30 @@ export function MoreInfoSection({
 export function ContactCta() {
   return (
     <AnimatedSection
-      className="bg-stone-950 px-5 py-16 text-white sm:px-8 lg:px-10"
+      className="border-t border-stone-200 bg-white px-5 py-16 text-stone-950 sm:px-8 lg:px-10"
       id="contact"
       innerClassName="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-300">
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
             Contact
           </p>
           <h2 className="mt-4 max-w-2xl text-2xl font-semibold leading-tight sm:text-4xl">
-            Ready to create clean, responsive frontend experiences.
+            Let&apos;s build clean, responsive frontend experiences.
           </h2>
-          <p className="mt-4 max-w-2xl leading-7 text-stone-300">
-            I am open to frontend opportunities where I can build polished React
-            and Next.js interfaces, learn continuously, and contribute to real
-            product value.
+          <p className="mt-4 max-w-2xl leading-7 text-stone-600">
+            I am currently a Frontend Developer at Fixed Egypt (FEDIS), building
+            polished React and Next.js interfaces. I am always happy to connect,
+            share ideas, and talk about frontend development.
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
           <a
-            className="inline-flex h-12 items-center justify-center rounded-md bg-teal-500 px-6 text-sm font-semibold text-stone-950 transition duration-300 hover:-translate-y-1 hover:bg-teal-300"
+            className="inline-flex h-12 items-center justify-center rounded-md bg-teal-700 px-6 text-sm font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-teal-800"
             href="mailto:nehalhamada2001@gmail.com">
             Send Email
           </a>
           <a
-            className="inline-flex h-12 items-center justify-center rounded-md border border-white/20 px-6 text-sm font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-rose-300 hover:text-rose-200"
+            className="inline-flex h-12 items-center justify-center rounded-md border border-stone-300 px-6 text-sm font-semibold text-stone-900 transition duration-300 hover:-translate-y-1 hover:border-rose-300 hover:text-rose-700"
             href="/nehal-hamada-frontend-developer.pdf"
             target="_blank"
             rel="noopener noreferrer">
